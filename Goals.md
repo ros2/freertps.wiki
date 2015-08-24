@@ -1,1 +1,3 @@
 FreeRTPS aims to be a "small" RTPS implementation capable of fitting in a variety of microcontrollers using only on-chip memory and flash. At time of writing, only the Ethernet physical layer is supported, but over time we hope to extend FreeRTPS to communicate (using gateways) across "smaller" physical layers.
+
+FreeRTPS is provided under the Apache 2.0 license. This license is similar to the BSD license in many ways. It allows you to freely use FreeRTPS with just about anything. [This article from Bruce Perens](http://www.datamation.com/osrc/article.php/12068_3803101_2/Bruce-Perens-How-Many-Open-Source-Licenses-Do-You-Need.htm) explains how the Apache License fits within the world of modern open-source licenses.
