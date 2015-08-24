@@ -1,1 +1,1 @@
-hello, these are my goals
+FreeRTPS aims to be a "small" RTPS implementation capable of fitting in a variety of microcontrollers using only on-chip memory and flash. At time of writing, only the Ethernet physical layer is supported, but over time we hope to extend FreeRTPS to communicate (using gateways) across "smaller" physical layers.
