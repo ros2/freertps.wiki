@@ -21,7 +21,7 @@ sudo apt-get install gcc-arm-none-eabi
 At time of writing, we need to build OpenOCD from source in order to use the latest members of the STM32 family. Let's do that in `~/openocd` and install into `/usr/local` as follows:
 
 ```
-sudo apt-get install libtool autoconf automake
+sudo apt-get install libtool autoconf automake pkg-config
 cd ~
 git clone http://repo.or.cz/openocd.git
 cd openocd
