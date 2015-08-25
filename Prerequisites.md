@@ -27,6 +27,6 @@ git clone http://repo.or.cz/openocd.git
 cd openocd
 ./bootstrap
 ./configure --enable-stlink --enable-ftdi --prefix=/usr/local
-make
+make -j4
 sudo make install
 ```
