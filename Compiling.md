@@ -5,3 +5,11 @@ cd ~
 git clone https://github.com/ros2/freertps
 cd freertps
 ```
+
+Next, let's start compiling FreeRTPS. A top-level invocation of `make` will compile FreeRTPS for all target systems:
+
+```
+make
+```
+
+Hooray! That's it.
