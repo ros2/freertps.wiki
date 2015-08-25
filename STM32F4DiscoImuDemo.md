@@ -19,4 +19,4 @@ The last step is to jumper the newly-freed accelerometer SPI MOSI pin to an unus
 
 Here is a close-up photo of the jumper. (Sorry, old cellphone camera... if you need a better photo, let me know and we'll take a microscope photo.)
 
-[[images/stm32f4_disco_trace_cut_closeup.jpg]]
+[[images/stm32f4_disco_top_closeup.jpg]]
