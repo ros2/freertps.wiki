@@ -1,3 +1,5 @@
+This page assumes that you have already completed the steps on the [Prerequisites](Prerequisites) page.
+
 First, we need to check out FreeRTPS from Github. Let's assume that you would like it to be in `~/freertps`:
 
 ```
