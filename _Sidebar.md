@@ -1,3 +1,3 @@
-[Home](Home)
-
-[Goals](Goals)
+**FreeRTPS Wiki**
+* [Home](Home)
+* [Goals](Goals)
