@@ -1,5 +1,13 @@
 NOTE: this text assumes that freertps is installed in `~/freertps` .
 
+### Step 0: Attach a USB-UART converter to `stdout` of the STM32F4
+
+This isn't strictly necessary, but it's useful for debugging and evaluation to see what the STM32F4 is printing to its `stdout` console. Any 3.3v USB-UART converter will bring this stream back to your workstation, but we have found that the TTL-232R-RPI cable from FTDI works great and already comes with 100-mil connectors crimped onto the wires. It is available from [Mouser](http://www.mouser.com/ProductDetail/FTDI/TTL-232R-RPI/?qs=%2fha2pyFadujx5k75gqjHku4ZkLlBqC0KzJFARahdQjdgoXhqKAtR1A%3d%3d) and [Digikey](http://www.digikey.com/product-search/en?keywords=TTL-232R-RPI), among others.
+
+The current FreeRTPS STM32F4 library directs `stdout` to UART6, which uses pin PC6 for its TX line. This is convenient because there is a ground connection right next to it on the STM32F4-Discovery board, so it's easy to plug in the RX and GND pins of a USB-UART gadget, as shown in the lower-right of this photo. (Note that depending on which USB-UART cable you use, you may need to swap the yellow and orange wires.)
+
+[[images/stm32f4_disco_top.jpg]]
+
 ### STM32F4 talker
 
 First, let's program your STM32F4-Discovery board with the `talker` firmware:
