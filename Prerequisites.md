@@ -17,7 +17,7 @@ sudo apt-get update
 sudo apt-get install gcc-arm-none-eabi
 ```
 
-At time of writing, to use the latest members of the STM32 family, we need to build OpenOCD from source. Let's do that in `~/openocd` and install into `/usr/local` as follows:
+At time of writing, we need to build OpenOCD from source in order to use the latest members of the STM32 family. Let's do that in `~/openocd` and install into `/usr/local` as follows:
 
 ```
 cd ~
