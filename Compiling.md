@@ -13,3 +13,5 @@ make
 ```
 
 Hooray! That's it.
+
+Note that FreeRTPS has a bit of an unusual toolchain: since CMake only allows one compiler per build tree, a top-level `make` invocation in the FreeRTPS code tree will create a separate build tree for each target system, invokes CMake once per build tree for configuration, and finally invoke `make` once per build tree.
