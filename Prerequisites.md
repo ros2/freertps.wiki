@@ -13,7 +13,7 @@ Next, let's install the pre-built compiler toolchain for ARM Cortex-M. On Ubuntu
 
 ```
 sudo apt-get install software-properties-common
-sudo apt-add-repository ppa:terry.guo/gcc-arm-embedded
+sudo apt-add-repository -y ppa:terry.guo/gcc-arm-embedded
 sudo apt-get update
 sudo apt-get install gcc-arm-none-eabi
 ```
