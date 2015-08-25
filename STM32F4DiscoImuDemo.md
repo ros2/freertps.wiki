@@ -2,3 +2,6 @@ The STM32F4-Discovery board unfortunately has a design decision which prevents u
 
 #### Step 1: cut trace from STM32F4 to the accelerometer SPI CS pin
 Here is a photo of the bottom of the STM32F4-Discovery board, with the region of interest circled:
+
+[[images/stm32f4_disco_bottom.jpg]]
+
