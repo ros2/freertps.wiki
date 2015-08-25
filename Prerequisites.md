@@ -2,11 +2,11 @@ FreeRTPS is designed for portability, so it does not have any runtime dependenci
 
 To compile and run FreeRTPS on a microcontroller (MCU), you'll need a cross-compiler. At time of writing, the only supported MCU targets are bare-metal [STM32](http://www.st.com/web/en/catalog/mmc/FM141/SC1169) processors. To use FreeRTPS with STM32, you'll need the ARM Cortex-M port of gcc (arm-none-eabi) and OpenOCD. The following sections will walk through the installation of these tools on Ubuntu 14.04 LTS (Trusty).
 
-First, let's install the tools required to compile freertps on Linux:
+First, let's install the tools required to retrieve, compile, and run freertps on Linux:
 
 ```
 sudo apt-get update
-sudo apt-get install build-essential cmake
+sudo apt-get install build-essential cmake git
 ```
 
 Next, let's install the pre-built compiler toolchain for ARM Cortex-M. On Ubuntu, we can do this easily from an Ubuntu Personal Package Archive (PPA) maintained by Terry Guo of ARM:
