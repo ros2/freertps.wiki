@@ -16,3 +16,7 @@ Everyone has their own strategy for how to do this, but I like to use an exacto 
 The last step is to jumper the newly-freed accelerometer SPI MOSI pin to an unused STM32F4 pin which can also multiplex the SPI1 MOSI signal. We'll use pin PB5. Although PB5 has a nice big header exposed on the STM32F4-Discovery board, the accelerometer MOSI line is a bit more difficult to access. I just scraped the soldermask off one of its vias and then soldered a rework wire from the exposed via to the PB5 header. Here is the finished product:
 
 [[images/stm32f4_disco_top.jpg]]
+
+Here is a close-up photo of the jumper. (Sorry, old cellphone camera... if you need a better photo, let me know and we'll take a microscope photo.)
+
+[[images/stm32f4_disco_trace_cut_closeup.jpg]]
