@@ -1,2 +1,2 @@
-* (Home)[Home]
-* (Goals)[Goals]
+[Home](Home)
+[Goals](Goals)
