@@ -30,3 +30,5 @@ cd openocd
 make -j4
 sudo make install
 ```
+
+Hooray! That's it. Now, let's continue on to [compile FreeRTPS](Compiling).
