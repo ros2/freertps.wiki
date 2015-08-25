@@ -1,3 +1,5 @@
+These demos require that you complete the steps on the [Prerequisites](Prerequisites) and [Compiling](Compiling) pages.
+
 ### List of FreeRTPS demos, sorted by target system
 
 * Native POSIX (e.g., Linux)
