@@ -6,7 +6,7 @@ This code is extremely experimental. It is an abomination. Approximately everyth
 
 #### WARNING ACHTUNG ATTENTION ADVERTENCIA
 
-At time of writing, FreeRTPS can be used either standalone or linked against the Linux port of ROS2, using the ROS Middleware (rmw) abstraction layer. This abstraction layer is partially implemented by the rmw_freertps package. However, using ROS2+FreeRTPS on standalone firmware images is currently not working (though this is being actively pursued). 
+At time of writing, FreeRTPS can be used either standalone or linked against the Linux port of ROS2, using the ROS Middleware (rmw) abstraction layer. This abstraction layer is partially implemented by the rmw_freertps package. However, using rmw_freertps on standalone firmware images is currently not working (though this is being actively pursued). Fortunately, you don't need all of `rmw` in order to communicate with ROS nodes; you simply need to be able to send and receive RTPS messages.
 
 For standalone firmware, FreeRTPS can be used "standalone" (i.e., without the ROS2 abstraction layers) and can generate images for the STM32F4 and STM32F7 "discovery" evaluation boards.
 
