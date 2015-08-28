@@ -28,7 +28,7 @@ Assuming there is a ROS2 workspace in `~/ros2_ws`, let's start up the OpenSplice
 ```
 cd ~/ros2_ws
 source install/setup.bash
-listener__rmw_opensplice_cpp
+listener_best_effort__rmw_opensplice_cpp
 ```
 
 Now, let's start a FreeRTPS talker in another terminal:
@@ -39,5 +39,3 @@ build/native-posix/apps/talker/talker
 ```
 
 You should see "Hello, World" messages going from one terminal to the other. Hooray!
-
-**NOTE: this is broken. Need to fix it.**
