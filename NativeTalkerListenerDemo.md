@@ -37,7 +37,7 @@ Now, let's start a FreeRTPS talker in another terminal:
 
 ```
 cd ~/freertps
-build/native-posix/apps/listener/listener
+build/native-posix/apps/talker/talker
 ```
 
 You should see "Hello, World" messages going from one terminal to the other. Hooray!
