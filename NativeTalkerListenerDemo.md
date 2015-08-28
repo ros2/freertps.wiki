@@ -21,8 +21,6 @@ build/native-posix/apps/listener/listener
 
 You should see "Hello, World" messages going from one terminal to the other. Hooray!
 
-**NOTE: this is broken. Need to fix it.**
-
 #### Demo: FreeRTPS talker communicating with an OpenSplice listener
 
 Assuming there is a ROS2 workspace in `~/ros2_ws`, let's start up the OpenSplice listener in one terminal:
