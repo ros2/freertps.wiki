@@ -9,13 +9,13 @@ sudo apt-get update
 sudo apt-get install build-essential cmake git
 ```
 
-Next, let's install the pre-built compiler toolchain for ARM Cortex-M. On Ubuntu, we can do this easily from an Ubuntu Personal Package Archive (PPA) maintained by Terry Guo of ARM:
+Next, let's install the pre-built compiler toolchain for ARM Cortex-M. On Ubuntu, we can do this easily from an Ubuntu Personal Package Archive (PPA) maintained by “GCC ARM Embedded Maintainers” team:
 
 ```
 sudo apt-get install software-properties-common
-sudo apt-add-repository -y ppa:terry.guo/gcc-arm-embedded
+sudo add-apt-repository ppa:team-gcc-arm-embedded/ppa
 sudo apt-get update
-sudo apt-get install gcc-arm-none-eabi
+sudo apt-get install gcc-arm-embedded
 ```
 
 At time of writing, we need to build OpenOCD from source in order to use the latest members of the STM32 family. Let's do that in `~/openocd` and install into `/usr/local` as follows:
